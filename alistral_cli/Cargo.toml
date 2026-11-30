@@ -97,7 +97,7 @@ uuid = { version = "1.23.4", features = ["v7"] }
 
 [features]
 default = []
-full = ["musicbrainz", "lookup", "stats", "radio", "subsonic"]
+full = ["musicbrainz", "lookup", "stats", "radio", "subsonic", "report"]
 
 # Commands
 musicbrainz = ["symphonize"]
