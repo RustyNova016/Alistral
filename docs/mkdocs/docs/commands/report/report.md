@@ -1,5 +1,5 @@
 # Reports
-Reports are a powerful dashboard to have a view of your statistics over a given period. You can provide any interval using plain language that follows the [alien_time parsing rules](https://docs.rs/alien_time/latest/alien_time/intervals/fn.parse_human_interval.html) (Use quotes around multiple words):
+Reports are a powerful dashboard to have a view of your statistics over a given period. You can provide any interval using plain language that follows the [alien_time parsing rules](https://docs.rs/alien_time/latest/alien_time/fn.parse_human_interval.html#parsable-sentences) (Use quotes around multiple words):
 
 ```bash
 # Yearly report for 2025

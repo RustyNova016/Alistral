@@ -42,3 +42,18 @@ The compiled binary should be at `./.target/release/alistral`
 You can find community made packages on repology. However always prefer addressing bugs on the packager's bug tracker instead, as it may not be a bug that I caused:
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/alistral.svg)](https://repology.org/project/alistral/versions)
+
+## Shell completions:
+
+Generate shell completions with:
+
+- zsh:
+```console
+$ alistral --generate=zsh > /usr/local/share/zsh/site-functions/_alistral
+$ compinit
+```
+- fish:
+```console
+$ alistral --generate=fish > alistral.fish
+$ . ./alistral.fish
+```
