@@ -67,7 +67,7 @@ dependencies = [
  "directories",
  "extend",
  "futures",
- "hotpath",
+ "hotpath 0.25.1",
  "indoc",
  "inquire",
  "interzic",
@@ -225,7 +225,7 @@ dependencies = [
  "blocking",
  "bon",
  "governor",
- "hotpath",
+ "hotpath 0.25.1",
  "serde_core",
  "serde_json",
  "snafu",
@@ -236,14 +236,15 @@ dependencies = [
 
 [[package]]
 name = "api_bindium"
-version = "0.5.3"
-source = "git+https://github.com/RustyNova016/api_bindium?rev=f162762bf660491c1b65a5051a32df457eb782a0#f162762bf660491c1b65a5051a32df457eb782a0"
+version = "0.6.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "0b5cd2b53344f10ea3d422f12e2d4f0e2d79a6979c84c28b88696e1b17d9a84e"
 dependencies = [
  "async-io",
  "blocking",
  "bon",
  "governor",
- "hotpath",
+ "hotpath 0.33.1",
  "serde_core",
  "serde_json",
  "snafu",
@@ -1160,6 +1161,9 @@ name = "deranged"
 version = "0.5.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9e9de72ce2ad1f90dc62fa25f0f430ef85eb4b0d8fa0be4f30373bc40a21d28e"
+dependencies = [
+ "serde_core",
+]
 
 [[package]]
 name = "derive-getters"
@@ -1767,7 +1771,7 @@ dependencies = [
  "futures-core",
  "futures-util",
  "hdrhistogram",
- "hotpath-macros",
+ "hotpath-macros 0.25.1",
  "libc",
  "pin-project-lite",
  "quanta",
@@ -1782,10 +1786,51 @@ dependencies = [
 ]
 
 [[package]]
+name = "hotpath"
+version = "0.33.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e68c67280a589200540a7da751fc2dff99501655ff59623c0fba299a68abcd8b"
+dependencies = [
+ "arc-swap",
+ "cfg-if",
+ "crossbeam-channel",
+ "futures-core",
+ "hdrhistogram",
+ "hotpath-drain",
+ "hotpath-macros 0.33.1",
+ "libc",
+ "pin-project-lite",
+ "quanta",
+ "regex-lite",
+ "serde",
+ "serde_json",
+ "time",
+ "tiny_http",
+ "ureq",
+]
+
+[[package]]
+name = "hotpath-drain"
+version = "0.33.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a3cbd090836fa4f0e43e75ae635237cfec58f6f1f2f6de14c2683a8f6e36de4e"
+
+[[package]]
 name = "hotpath-macros"
 version = "0.25.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "846bde0d9600d98434e1aac376977d7718bfe3d2f5312a041b7c59a6a466c51a"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 2.0.119",
+]
+
+[[package]]
+name = "hotpath-macros"
+version = "0.33.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b4db3c637c6c3cf7120ab641f12f83aa19dfa015679ac1b29e16b15684c7a3e3"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -2382,11 +2427,11 @@ name = "listenbrainz_rs"
 version = "0.1.0"
 source = "git+https://github.com/RustyNova016/listenbrainz_rs?rev=5ba127b377c0acd2c3169e73a3f849371bcf595e#5ba127b377c0acd2c3169e73a3f849371bcf595e"
 dependencies = [
- "api_bindium 0.5.3 (registry+https://github.com/rust-lang/crates.io-index)",
+ "api_bindium 0.5.3",
  "async-executor",
  "bon",
  "chrono",
- "hotpath",
+ "hotpath 0.25.1",
  "serde",
  "serde_json",
  "snafu",
@@ -2539,7 +2584,7 @@ dependencies = [
  "deadpool",
  "extend",
  "futures",
- "hotpath",
+ "hotpath 0.25.1",
  "itertools 0.15.0",
  "listenbrainz",
  "listenbrainz_rs",
@@ -2563,14 +2608,14 @@ dependencies = [
 
 [[package]]
 name = "musicbrainz_rs"
-version = "0.14.0"
-source = "git+https://github.com/RustyNova016/musicbrainz_rs?rev=c7dcc7cd730108b090f994d9bbb757619a561df9#c7dcc7cd730108b090f994d9bbb757619a561df9"
+version = "0.15.0"
+source = "git+https://github.com/RustyNova016/musicbrainz_rs?rev=46dca560fe5da66b3a4b84fd4a421b834dd17a95#46dca560fe5da66b3a4b84fd4a421b834dd17a95"
 dependencies = [
- "api_bindium 0.5.3 (git+https://github.com/RustyNova016/api_bindium?rev=f162762bf660491c1b65a5051a32df457eb782a0)",
+ "api_bindium 0.6.0",
  "bon",
  "chrono",
  "glob",
- "hotpath",
+ "hotpath 0.33.1",
  "lucene_query_builder",
  "regex",
  "serde",
