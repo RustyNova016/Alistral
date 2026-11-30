@@ -16,9 +16,10 @@ Configuration for the commands
 
 # CommandConfig Properties
 
-| Property        | Type   | Required | Nullable       | Defined by                                                                                           |
-| :-------------- | :----- | :------- | :------------- | :--------------------------------------------------------------------------------------------------- |
-| [daily](#daily) | Merged | Optional | cannot be null | [Config](config-defs-commandconfig-properties-daily.md "path#/$defs/CommandConfig/properties/daily") |
+| Property            | Type   | Required | Nullable       | Defined by                                                                                               |
+| :------------------ | :----- | :------- | :------------- | :------------------------------------------------------------------------------------------------------- |
+| [daily](#daily)     | Merged | Optional | cannot be null | [Config](config-defs-commandconfig-properties-daily.md "path#/$defs/CommandConfig/properties/daily")     |
+| [reports](#reports) | Merged | Optional | cannot be null | [Config](config-defs-commandconfig-properties-reports.md "path#/$defs/CommandConfig/properties/reports") |
 
 ## daily
 
@@ -43,3 +44,27 @@ any of
 * [Untitled object in Config](config-defs-dailycommandconfig.md "check type definition")
 
 * [Untitled null in Config](config-defs-commandconfig-properties-daily-anyof-1.md "check type definition")
+
+## reports
+
+
+
+`reports`
+
+* is optional
+
+* Type: merged type ([Details](config-defs-commandconfig-properties-reports.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-commandconfig-properties-reports.md "path#/$defs/CommandConfig/properties/reports")
+
+### reports Type
+
+merged type ([Details](config-defs-commandconfig-properties-reports.md))
+
+any of
+
+* [Untitled object in Config](config-defs-reportconfig.md "check type definition")
+
+* [Untitled null in Config](config-defs-commandconfig-properties-reports-anyof-1.md "check type definition")

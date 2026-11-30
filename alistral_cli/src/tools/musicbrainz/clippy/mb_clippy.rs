@@ -51,14 +51,14 @@ pub fn mb_clippy_stream(
 ) {
     let (entity_send, entity_stream) = channel::<Arc<MainEntity>>(10);
 
-    #[cfg(feature = "hotpath")]
-    let (entity_send, entity_stream) = hotpath::channel!(
-        (entity_send, entity_stream),
-        capacity = 10,
-        log = true,
-        label = "Clippy Lint Channel",
-        proxy = true
-    );
+    // #[cfg(feature = "hotpath")]
+    // let (entity_send, entity_stream) = hotpath::channel!(
+    //     (entity_send, entity_stream),
+    //     capacity = 10,
+    //     log = true,
+    //     label = "Clippy Lint Channel",
+    //     proxy = true
+    // );
 
     let stream = entity_stream
         .map(move |entity| {

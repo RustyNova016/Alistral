@@ -14,7 +14,7 @@ regex = "1.11.3"
 url = "2.5.4"
 
 # Api bindings
-musicbrainz_rs = {git = "https://github.com/RustyNova016/musicbrainz_rs", rev = "c7dcc7cd730108b090f994d9bbb757619a561df9", features = ["async", "rate_limit", "rustls", "extras", "tracing"] }
+musicbrainz_rs = { version = "0.15.0", features = ["async", "rate_limit", "rustls", "extras", "tracing"] }
 listenbrainz = { branch = "alistral_version", git = "https://github.com/RustyNova016/listenbrainz-rs.git", default-features = false, features = ["tls-native"] }
 listenbrainz_rs = { git = "https://github.com/RustyNova016/listenbrainz_rs", rev = "5ba127b377c0acd2c3169e73a3f849371bcf595e", features = ["async", "rate_limit", "tracing"] }
 
@@ -43,7 +43,7 @@ owo-colors = { version = "4.2.1", optional = true}
 bon = "3.8.1"
 
 # Debuging
-hotpath = { version = "0.25.0", optional = true, features = ["futures"] }
+#hotpath = { version = "0.33.0", optional = true, features = ["futures"] }
 
 # Others
 chrono = "0.4.42"
@@ -60,8 +60,8 @@ pretty_format = ["dep:owo-colors"]
 backtrace = ["musicbrainz_rs/backtrace", "listenbrainz_rs/backtrace"]
 
 # Debugging
-hotpath = ["dep:hotpath", "hotpath/hotpath", "musicbrainz_rs/hotpath", "musicbrainz_rs/hotpath-http", "listenbrainz_rs/hotpath", "listenbrainz_rs/hotpath-http"]
-hotpath-alloc = ["hotpath/hotpath-alloc", "musicbrainz_rs/hotpath-alloc"]
+hotpath = ["musicbrainz_rs/hotpath", "musicbrainz_rs/hotpath-http", "listenbrainz_rs/hotpath", "listenbrainz_rs/hotpath-http"]
+hotpath-alloc = ["musicbrainz_rs/hotpath-alloc"]
 
 [lints.clippy]
 result_large_err = { level = "allow", priority = 1 }

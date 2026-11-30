@@ -1,0 +1,39 @@
+# Untitled object in Config Schema
+
+```txt
+path#/$defs/TopArtists
+```
+
+
+
+| Abstract            | Extensible | Status         | Identifiable | Custom Properties | Additional Properties | Access Restrictions | Defined In                                                                        |
+| :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :-------------------------------------------------------------------------------- |
+| Can be instantiated | No         | Unknown status | No           | Forbidden         | Allowed               | none                | [config.schema.json\*](../../../../out/config.schema.json "open original schema") |
+
+## TopArtists Type
+
+`object` ([Details](config-defs-topartists.md))
+
+# TopArtists Properties
+
+| Property                           | Type     | Required | Nullable       | Defined by                                                                                      |
+| :--------------------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings) | `object` | Required | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/TopArtists/properties/table_settings") |
+
+## table\_settings
+
+
+
+`table_settings`
+
+* is required
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/TopArtists/properties/table_settings")
+
+### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))

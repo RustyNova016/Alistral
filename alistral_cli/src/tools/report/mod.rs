@@ -30,10 +30,10 @@ pub mod sections;
 /// A report full of stats on a given timeframe
 #[derive(clap::Parser, Debug, Clone)]
 pub struct ReportCommand {
-    /// The date to use for the weekly report based on the previous 7 days (The day you specify doesn't count)
+    /// The date to use for the report. Uses alien_time parsing rules
     time_interval: String,
 
-    /// Name of the user to provide a daily report
+    /// Name of the user
     #[arg(short, long)]
     username: Option<String>,
 
