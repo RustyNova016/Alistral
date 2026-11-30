@@ -294,6 +294,206 @@ Saved usertokens
 
 # Config Definitions
 
+## Definitions group AllTimeChangesArtists
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/AllTimeChangesArtists"}
+```
+
+| Property                           | Type     | Required | Nullable       | Defined by                                                                                                 |
+| :--------------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/AllTimeChangesArtists/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/AllTimeChangesArtists/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group AllTimeChangesLabels
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/AllTimeChangesLabels"}
+```
+
+| Property                             | Type     | Required | Nullable       | Defined by                                                                                                |
+| :----------------------------------- | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-1) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/AllTimeChangesLabels/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/AllTimeChangesLabels/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group AllTimeChangesRecordings
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/AllTimeChangesRecordings"}
+```
+
+| Property                             | Type     | Required | Nullable       | Defined by                                                                                                    |
+| :----------------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------ |
+| [table\_settings](#table_settings-2) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/AllTimeChangesRecordings/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/AllTimeChangesRecordings/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group AllTimeChangesReleaseGroups
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/AllTimeChangesReleaseGroups"}
+```
+
+| Property                             | Type     | Required | Nullable       | Defined by                                                                                                       |
+| :----------------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-3) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/AllTimeChangesReleaseGroups/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/AllTimeChangesReleaseGroups/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group AllTimeChangesReleases
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/AllTimeChangesReleases"}
+```
+
+| Property                             | Type     | Required | Nullable       | Defined by                                                                                                  |
+| :----------------------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-4) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/AllTimeChangesReleases/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/AllTimeChangesReleases/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
 ## Definitions group Bump
 
 Reference this group by using
@@ -406,6 +606,206 @@ Reference this group by using
 | Property | Type | Required | Nullable | Defined by |
 | :------- | :--- | :------- | :------- | :--------- |
 
+## Definitions group ComebackArtists
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/ComebackArtists"}
+```
+
+| Property                             | Type     | Required | Nullable       | Defined by                                                                                           |
+| :----------------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-5) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/ComebackArtists/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/ComebackArtists/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group ComebackLabels
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/ComebackLabels"}
+```
+
+| Property                             | Type     | Required | Nullable       | Defined by                                                                                          |
+| :----------------------------------- | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-6) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/ComebackLabels/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/ComebackLabels/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group ComebackRecordings
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/ComebackRecordings"}
+```
+
+| Property                             | Type     | Required | Nullable       | Defined by                                                                                              |
+| :----------------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------ |
+| [table\_settings](#table_settings-7) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/ComebackRecordings/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/ComebackRecordings/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group ComebackReleaseGroups
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/ComebackReleaseGroups"}
+```
+
+| Property                             | Type     | Required | Nullable       | Defined by                                                                                                 |
+| :----------------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-8) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/ComebackReleaseGroups/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/ComebackReleaseGroups/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group ComebackReleases
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/ComebackReleases"}
+```
+
+| Property                             | Type     | Required | Nullable       | Defined by                                                                                            |
+| :----------------------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-9) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/ComebackReleases/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/ComebackReleases/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
 ## Definitions group CommandConfig
 
 Reference this group by using
@@ -414,9 +814,10 @@ Reference this group by using
 {"$ref":"path#/$defs/CommandConfig"}
 ```
 
-| Property        | Type   | Required | Nullable       | Defined by                                                                                           |
-| :-------------- | :----- | :------- | :------------- | :--------------------------------------------------------------------------------------------------- |
-| [daily](#daily) | Merged | Optional | cannot be null | [Config](config-defs-commandconfig-properties-daily.md "path#/$defs/CommandConfig/properties/daily") |
+| Property            | Type   | Required | Nullable       | Defined by                                                                                               |
+| :------------------ | :----- | :------- | :------------- | :------------------------------------------------------------------------------------------------------- |
+| [daily](#daily)     | Merged | Optional | cannot be null | [Config](config-defs-commandconfig-properties-daily.md "path#/$defs/CommandConfig/properties/daily")     |
+| [reports](#reports) | Merged | Optional | cannot be null | [Config](config-defs-commandconfig-properties-reports.md "path#/$defs/CommandConfig/properties/reports") |
 
 ### daily
 
@@ -441,6 +842,30 @@ any of
 * [Untitled object in Config](config-defs-dailycommandconfig.md "check type definition")
 
 * [Untitled null in Config](config-defs-commandconfig-properties-daily-anyof-1.md "check type definition")
+
+### reports
+
+
+
+`reports`
+
+* is optional
+
+* Type: merged type ([Details](config-defs-commandconfig-properties-reports.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-commandconfig-properties-reports.md "path#/$defs/CommandConfig/properties/reports")
+
+#### reports Type
+
+merged type ([Details](config-defs-commandconfig-properties-reports.md))
+
+any of
+
+* [Untitled object in Config](config-defs-reportconfig.md "check type definition")
+
+* [Untitled null in Config](config-defs-commandconfig-properties-reports-anyof-1.md "check type definition")
 
 ## Definitions group DailyCommandConfig
 
@@ -477,6 +902,286 @@ The minimum listens needed to display a track's anniversary / first discovery
 **minimum**: the value of this number must greater than or equal to: `0`
 
 **unknown format**: the value of this string must follow the format: `uint`
+
+## Definitions group DebutsRecordings
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/DebutsRecordings"}
+```
+
+| Property                              | Type     | Required | Nullable       | Defined by                                                                                            |
+| :------------------------------------ | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-10) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/DebutsRecordings/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/DebutsRecordings/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group DebutsReleases
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/DebutsReleases"}
+```
+
+| Property                              | Type     | Required | Nullable       | Defined by                                                                                          |
+| :------------------------------------ | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-11) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/DebutsReleases/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/DebutsReleases/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group DiscoveredArtists
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/DiscoveredArtists"}
+```
+
+| Property                              | Type     | Required | Nullable       | Defined by                                                                                             |
+| :------------------------------------ | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-12) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/DiscoveredArtists/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/DiscoveredArtists/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group DiscoveredLabels
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/DiscoveredLabels"}
+```
+
+| Property                              | Type     | Required | Nullable       | Defined by                                                                                            |
+| :------------------------------------ | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-13) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/DiscoveredLabels/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/DiscoveredLabels/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group DiscoveredRecordings
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/DiscoveredRecordings"}
+```
+
+| Property                              | Type     | Required | Nullable       | Defined by                                                                                                |
+| :------------------------------------ | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-14) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/DiscoveredRecordings/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/DiscoveredRecordings/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group DiscoveredReleaseGroups
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/DiscoveredReleaseGroups"}
+```
+
+| Property                              | Type     | Required | Nullable       | Defined by                                                                                                   |
+| :------------------------------------ | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-15) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/DiscoveredReleaseGroups/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/DiscoveredReleaseGroups/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group DiscoveredReleases
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/DiscoveredReleases"}
+```
+
+| Property                              | Type     | Required | Nullable       | Defined by                                                                                              |
+| :------------------------------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------ |
+| [table\_settings](#table_settings-16) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/DiscoveredReleases/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/DiscoveredReleases/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
 
 ## Definitions group InterzicConfig
 
@@ -728,6 +1433,113 @@ Reference this group by using
 
 **unknown format**: the value of this string must follow the format: `uint32`
 
+## Definitions group ReportConfig
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/ReportConfig"}
+```
+
+| Property            | Type     | Required | Nullable       | Defined by                                                                                             |
+| :------------------ | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------- |
+| [presets](#presets) | `object` | Required | cannot be null | [Config](config-defs-reportconfig-properties-presets.md "path#/$defs/ReportConfig/properties/presets") |
+
+### presets
+
+
+
+`presets`
+
+* is required
+
+* Type: `object` ([Details](config-defs-reportconfig-properties-presets.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reportconfig-properties-presets.md "path#/$defs/ReportConfig/properties/presets")
+
+#### presets Type
+
+`object` ([Details](config-defs-reportconfig-properties-presets.md))
+
+## Definitions group ReportPreset
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/ReportPreset"}
+```
+
+| Property              | Type    | Required | Nullable       | Defined by                                                                                               |
+| :-------------------- | :------ | :------- | :------------- | :------------------------------------------------------------------------------------------------------- |
+| [sections](#sections) | `array` | Required | cannot be null | [Config](config-defs-reportpreset-properties-sections.md "path#/$defs/ReportPreset/properties/sections") |
+
+### sections
+
+
+
+`sections`
+
+* is required
+
+* Type: an array of merged types ([Details](config-defs-sectiontype.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reportpreset-properties-sections.md "path#/$defs/ReportPreset/properties/sections")
+
+#### sections Type
+
+an array of merged types ([Details](config-defs-sectiontype.md))
+
+## Definitions group ReportTableSettings
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/ReportTableSettings"}
+```
+
+| Property                 | Type      | Required | Nullable       | Defined by                                                                                                               |
+| :----------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------- |
+| [row\_count](#row_count) | `integer` | Required | cannot be null | [Config](config-defs-reporttablesettings-properties-row_count.md "path#/$defs/ReportTableSettings/properties/row_count") |
+
+### row\_count
+
+
+
+`row_count`
+
+* is required
+
+* Type: `integer`
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings-properties-row_count.md "path#/$defs/ReportTableSettings/properties/row_count")
+
+#### row\_count Type
+
+`integer`
+
+#### row\_count Constraints
+
+**minimum**: the value of this number must greater than or equal to: `0`
+
+**unknown format**: the value of this string must follow the format: `uint`
+
+## Definitions group SectionType
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/SectionType"}
+```
+
+| Property | Type | Required | Nullable | Defined by |
+| :------- | :--- | :------- | :------- | :--------- |
+
 ## Definitions group SubsonicConfig
 
 Reference this group by using
@@ -836,3 +1648,193 @@ The username of the user
 #### username Type
 
 `string`
+
+## Definitions group TopArtists
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/TopArtists"}
+```
+
+| Property                              | Type     | Required | Nullable       | Defined by                                                                                      |
+| :------------------------------------ | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-17) | `object` | Required | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/TopArtists/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is required
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/TopArtists/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+## Definitions group TopRecordings
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/TopRecordings"}
+```
+
+| Property                              | Type     | Required | Nullable       | Defined by                                                                                         |
+| :------------------------------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-18) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/TopRecordings/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/TopRecordings/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group TopReleaseGroups
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/TopReleaseGroups"}
+```
+
+| Property                              | Type     | Required | Nullable       | Defined by                                                                                            |
+| :------------------------------------ | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-19) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/TopReleaseGroups/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/TopReleaseGroups/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group TopReleases
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/TopReleases"}
+```
+
+| Property                              | Type     | Required | Nullable       | Defined by                                                                                       |
+| :------------------------------------ | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-20) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/TopReleases/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/TopReleases/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```
+
+## Definitions group Toplabels
+
+Reference this group by using
+
+```json
+{"$ref":"path#/$defs/Toplabels"}
+```
+
+| Property                              | Type     | Required | Nullable       | Defined by                                                                                     |
+| :------------------------------------ | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------- |
+| [table\_settings](#table_settings-21) | `object` | Optional | cannot be null | [Config](config-defs-reporttablesettings.md "path#/$defs/Toplabels/properties/table_settings") |
+
+### table\_settings
+
+
+
+`table_settings`
+
+* is optional
+
+* Type: `object` ([Details](config-defs-reporttablesettings.md))
+
+* cannot be null
+
+* defined in: [Config](config-defs-reporttablesettings.md "path#/$defs/Toplabels/properties/table_settings")
+
+#### table\_settings Type
+
+`object` ([Details](config-defs-reporttablesettings.md))
+
+#### table\_settings Default Value
+
+The default value is:
+
+```json
+{
+  "row_count": 20
+}
+```

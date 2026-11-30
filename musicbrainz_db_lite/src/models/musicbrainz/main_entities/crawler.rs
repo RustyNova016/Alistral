@@ -25,13 +25,12 @@ pub fn crawler(
     // Declare the crawlers
     let (out_sender, out_reciever) = channel(10);
     let (crawl_sender, crawl_reciever) = unbounded();
-    #[cfg(feature = "hotpath")]
-    let (crawl_sender, crawl_reciever) = hotpath::channel!(
-        (crawl_sender, crawl_reciever),
-        log = true,
-        label = "Crawler Channel",
-        proxy = true
-    );
+    // #[cfg(feature = "hotpath")]
+    // let (crawl_sender, crawl_reciever) = hotpath::channel!(
+    //     (crawl_sender, crawl_reciever),
+    //     log = true,
+    //     label = "Crawler Channel"
+    // );
 
     let task = crawl_task(out_sender, crawl_reciever, client)
         .into_stream()

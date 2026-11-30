@@ -2,6 +2,67 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.7.10] - 2026-11-30
+
+### 🚀 Features
+
+- Add duration column to listen
+- Remove ListenCollWithTime
+- New report commands
+- Top recordings report
+- Generic entity tops
+- Lazy fetching
+- Add top to discoveries
+- Human time durations
+- Generic discovery report
+- Debuts report
+- Listen by months
+- Group by day report
+- All time top changes
+- Move to section types
+- Top comeback for entity
+- Configurable section list
+- Dynamic loading step count
+- Add alien_time parser
+
+### 🐛 Bug Fixes
+
+- Update rustls to fix CVEs
+- Missing charchart for lookup
+- Discoveries not having the proper listen counts
+- Database locked and api errors
+
+### 💼 Other
+
+- Make snafu the top level error reporter
+
+### 🚜 Refactor
+
+- Handle more path settings
+- Split sections for sections
+- Extract fetching errors
+- Move all username arguments to flags
+
+### 📚 Documentation
+
+- Improve install docs
+- Add report docs
+
+### ⚙️ Miscellaneous Tasks
+
+- Ci fixes
+- Document AI policy
+- Better AI policy
+- Remove youtube support
+- Fix dependencies
+- Fix clippy
+- Clippy fixes
+- Rebase updates
+- Remove YIM
+- Clippy fixes
+- Clippy fixes
+- Release v0.7.0
+
 ## [0.6.10] - 2026-10-01
 
 ### 🚀 Features
@@ -9,6 +70,7 @@ All notable changes to this project will be documented in this file.
 - Add overdue count to lookup
 - Yumako jam radio
 - Yumako info
+- Listen_count_scorer
 
 ### 🐛 Bug Fixes
 

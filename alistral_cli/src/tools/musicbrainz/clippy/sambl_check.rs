@@ -37,14 +37,14 @@ pub fn samble_clippy_stream(
 ) -> (Sender<Arc<MainEntity>>, impl Stream<Item = ()>) {
     let (entity_send, entity_stream) = channel::<Arc<MainEntity>>(10);
 
-    #[cfg(feature = "hotpath")]
-    let (entity_send, entity_stream) = hotpath::channel!(
-        (entity_send, entity_stream),
-        capacity = 10,
-        log = true,
-        label = "Sambl Lint Channel",
-        proxy = true
-    );
+    // #[cfg(feature = "hotpath")]
+    // let (entity_send, entity_stream) = hotpath::channel!(
+    //     (entity_send, entity_stream),
+    //     capacity = 10,
+    //     log = true,
+    //     label = "Sambl Lint Channel",
+    //     proxy = true
+    // );
 
     let stream = entity_stream
         .filter_map(async |entity| match entity.as_ref() {

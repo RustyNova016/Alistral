@@ -889,16 +889,15 @@ Generate playlists based on the listened recordings of two users
 
 Generate radio playlists for you
 
-**Usage:** `alistral report [OPTIONS] <START> <END>`
+**Usage:** `alistral report [OPTIONS] <TIME_INTERVAL>`
 
 ###### **Arguments:**
 
-* `<START>` — The date to use for the weekly report based on the previous 7 days (The day you specify doesn't count)
-* `<END>`
+* `<TIME_INTERVAL>` — The date to use for the report. Uses alien_time parsing rules
 
 ###### **Options:**
 
-* `-u`, `--username <USERNAME>` — Name of the user to provide a daily report
+* `-u`, `--username <USERNAME>` — Name of the user
 * `--lazy-fetching` — Enable lazy fetching. Instead of calculating all the stats at once, this calculate the stats when needed to display the next section. This allows progressively seeing the data without waiting for everything to compile
 * `--no-wait` — Disable the "Press enter to continue prompts"
 * `--preset <PRESET>` — Use this display preset

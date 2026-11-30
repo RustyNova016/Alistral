@@ -85,6 +85,61 @@
     "tokens"
   ],
   "$defs": {
+    "AllTimeChangesArtists": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "AllTimeChangesLabels": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "AllTimeChangesRecordings": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "AllTimeChangesReleaseGroups": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "AllTimeChangesReleases": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
     "Bump": {
       "type": "object",
       "properties": {
@@ -117,6 +172,61 @@
       "type": "array",
       "items": {
         "$ref": "#/$defs/Bump"
+      }
+    },
+    "ComebackArtists": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "ComebackLabels": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "ComebackRecordings": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "ComebackReleaseGroups": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "ComebackReleases": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
       }
     },
     "CommandConfig": {
@@ -157,6 +267,83 @@
           ],
           "format": "uint",
           "minimum": 0
+        }
+      }
+    },
+    "DebutsRecordings": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "DebutsReleases": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "DiscoveredArtists": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "DiscoveredLabels": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "DiscoveredRecordings": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "DiscoveredReleaseGroups": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "DiscoveredReleases": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
         }
       }
     },
@@ -280,6 +467,19 @@
         "sections"
       ]
     },
+    "ReportTableSettings": {
+      "type": "object",
+      "properties": {
+        "row_count": {
+          "type": "integer",
+          "format": "uint",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "row_count"
+      ]
+    },
     "SectionType": {
       "oneOf": [
         {
@@ -326,6 +526,7 @@
               "const": "TopArtists"
             }
           },
+          "$ref": "#/$defs/TopArtists",
           "required": [
             "type"
           ]
@@ -338,6 +539,7 @@
               "const": "Toplabels"
             }
           },
+          "$ref": "#/$defs/Toplabels",
           "required": [
             "type"
           ]
@@ -350,6 +552,7 @@
               "const": "TopRecordings"
             }
           },
+          "$ref": "#/$defs/TopRecordings",
           "required": [
             "type"
           ]
@@ -362,6 +565,7 @@
               "const": "TopReleases"
             }
           },
+          "$ref": "#/$defs/TopReleases",
           "required": [
             "type"
           ]
@@ -374,6 +578,7 @@
               "const": "TopReleaseGroups"
             }
           },
+          "$ref": "#/$defs/TopReleaseGroups",
           "required": [
             "type"
           ]
@@ -386,6 +591,7 @@
               "const": "DiscoveredArtists"
             }
           },
+          "$ref": "#/$defs/DiscoveredArtists",
           "required": [
             "type"
           ]
@@ -398,6 +604,7 @@
               "const": "DiscoveredLabels"
             }
           },
+          "$ref": "#/$defs/DiscoveredLabels",
           "required": [
             "type"
           ]
@@ -410,6 +617,7 @@
               "const": "DiscoveredRecordings"
             }
           },
+          "$ref": "#/$defs/DiscoveredRecordings",
           "required": [
             "type"
           ]
@@ -422,6 +630,7 @@
               "const": "DiscoveredReleases"
             }
           },
+          "$ref": "#/$defs/DiscoveredReleases",
           "required": [
             "type"
           ]
@@ -434,6 +643,7 @@
               "const": "DiscoveredReleaseGroups"
             }
           },
+          "$ref": "#/$defs/DiscoveredReleaseGroups",
           "required": [
             "type"
           ]
@@ -446,6 +656,7 @@
               "const": "AllTimeChangesArtists"
             }
           },
+          "$ref": "#/$defs/AllTimeChangesArtists",
           "required": [
             "type"
           ]
@@ -458,6 +669,7 @@
               "const": "AllTimeChangesLabels"
             }
           },
+          "$ref": "#/$defs/AllTimeChangesLabels",
           "required": [
             "type"
           ]
@@ -470,6 +682,7 @@
               "const": "AllTimeChangesRecordings"
             }
           },
+          "$ref": "#/$defs/AllTimeChangesRecordings",
           "required": [
             "type"
           ]
@@ -482,6 +695,7 @@
               "const": "AllTimeChangesReleases"
             }
           },
+          "$ref": "#/$defs/AllTimeChangesReleases",
           "required": [
             "type"
           ]
@@ -494,6 +708,7 @@
               "const": "AllTimeChangesReleaseGroups"
             }
           },
+          "$ref": "#/$defs/AllTimeChangesReleaseGroups",
           "required": [
             "type"
           ]
@@ -506,6 +721,7 @@
               "const": "DebutsRecordings"
             }
           },
+          "$ref": "#/$defs/DebutsRecordings",
           "required": [
             "type"
           ]
@@ -518,6 +734,7 @@
               "const": "DebutsReleases"
             }
           },
+          "$ref": "#/$defs/DebutsReleases",
           "required": [
             "type"
           ]
@@ -530,6 +747,7 @@
               "const": "ComebackArtists"
             }
           },
+          "$ref": "#/$defs/ComebackArtists",
           "required": [
             "type"
           ]
@@ -542,6 +760,7 @@
               "const": "ComebackLabels"
             }
           },
+          "$ref": "#/$defs/ComebackLabels",
           "required": [
             "type"
           ]
@@ -554,6 +773,7 @@
               "const": "ComebackRecordings"
             }
           },
+          "$ref": "#/$defs/ComebackRecordings",
           "required": [
             "type"
           ]
@@ -566,6 +786,7 @@
               "const": "ComebackReleases"
             }
           },
+          "$ref": "#/$defs/ComebackReleases",
           "required": [
             "type"
           ]
@@ -578,6 +799,7 @@
               "const": "ComebackReleaseGroups"
             }
           },
+          "$ref": "#/$defs/ComebackReleaseGroups",
           "required": [
             "type"
           ]
@@ -617,6 +839,62 @@
         "username",
         "password"
       ]
+    },
+    "TopArtists": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings"
+        }
+      },
+      "required": [
+        "table_settings"
+      ]
+    },
+    "TopRecordings": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "TopReleaseGroups": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "TopReleases": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
+    },
+    "Toplabels": {
+      "type": "object",
+      "properties": {
+        "table_settings": {
+          "$ref": "#/$defs/ReportTableSettings",
+          "default": {
+            "row_count": 20
+          }
+        }
+      }
     }
-  }
+  },
+  "$id": "path"
 }

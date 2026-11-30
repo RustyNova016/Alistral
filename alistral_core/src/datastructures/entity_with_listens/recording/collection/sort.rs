@@ -2,7 +2,6 @@ use itertools::Itertools as _;
 use musicbrainz_db_lite::GetConnectionError;
 use musicbrainz_db_lite::models::listenbrainz::listen::Listen;
 use musicbrainz_db_lite::models::listenbrainz::listen::relations::listen_recordings::ListenRecordingDBRel;
-use snafu::Backtrace;
 use snafu::ResultExt;
 use snafu::Snafu;
 use tracing::instrument;
@@ -76,8 +75,5 @@ pub enum RecordingStatsError {
     },
 
     #[snafu(display("Something went wrong with the database"))]
-    DatabaseError {
-        backtrace: Backtrace,
-        source: musicbrainz_db_lite::Error,
-    },
+    DatabaseError { source: musicbrainz_db_lite::Error },
 }
