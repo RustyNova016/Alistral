@@ -6,6 +6,7 @@ use alistral_core::models::listen_statistics_data::release_groups::ReleaseGroupS
 
 use crate::interface::errors::friendly_error::FriendlyPanic;
 use crate::interface::errors::friendly_error::GetFriendlyError;
+use crate::models::cli_components::reports::general_report::error::GeneralReportError;
 
 #[derive(Debug, snafu::Snafu)]
 #[snafu(visibility(pub(super)))]
@@ -53,6 +54,14 @@ pub enum SectionsError {
         #[snafu(implicit)]
         location: snafu::Location,
     },
+
+    /// Error while generating the `GeneralStats` section
+    GeneralReportError {
+        source: GeneralReportError,
+
+        #[snafu(implicit)]
+        location: snafu::Location,
+    },
 }
 
 impl GetFriendlyError for SectionsError {
@@ -63,6 +72,7 @@ impl GetFriendlyError for SectionsError {
             Self::RecordingStatsError { .. } => None,
             Self::ReleaseStatsError { .. } => None,
             Self::ReleaseGroupStatsError { .. } => None,
+            Self::GeneralReportError { source, .. } => source.get_friendly_error(),
         }
     }
 }
