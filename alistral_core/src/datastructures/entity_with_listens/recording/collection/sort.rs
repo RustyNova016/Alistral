@@ -70,10 +70,17 @@ impl Linker<RecordingWithListensCollection, Listen> for AlistralClient {
 pub enum RecordingStatsError {
     #[snafu(display("Could not get a connection for the database"))]
     ConnectionError {
-        #[snafu(backtrace)]
         source: GetConnectionError,
+
+        #[snafu(implicit)]
+        location: snafu::Location,
     },
 
     #[snafu(display("Something went wrong with the database"))]
-    DatabaseError { source: musicbrainz_db_lite::Error },
+    DatabaseError {
+        source: musicbrainz_db_lite::Error,
+
+        #[snafu(implicit)]
+        location: snafu::Location,
+    },
 }
