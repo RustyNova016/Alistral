@@ -72,7 +72,7 @@ dependencies = [
  "indoc",
  "inquire",
  "interzic",
- "itertools 0.15.0",
+ "itertools 0.16.0",
  "jiff",
  "jiff-chrono-conversions",
  "json5",
@@ -116,7 +116,7 @@ dependencies = [
  "bon",
  "chrono",
  "futures",
- "itertools 0.15.0",
+ "itertools 0.16.0",
  "musicbrainz-db-lite",
  "owo-colors",
  "rust_decimal",
@@ -2201,6 +2201,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "itertools"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "de7aab33a5f321dcd218eee5771b2b5fab21fcc09c39b40b7e2adb8fd882bfe8"
+dependencies = [
+ "either",
+]
+
+[[package]]
 name = "itoa"
 version = "1.0.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2581,7 +2590,7 @@ dependencies = [
  "deadpool",
  "extend",
  "futures",
- "itertools 0.15.0",
+ "itertools 0.16.0",
  "listenbrainz",
  "listenbrainz_rs",
  "musicbrainz_rs",
@@ -3852,7 +3861,7 @@ version = "0.9.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "287f59010008f0d7cf5e3b03196d666c1acc46c8d3e9cf34c28a1a7157601e72"
 dependencies = [
- "heck 0.4.1",
+ "heck 0.5.0",
  "proc-macro2",
  "quote",
  "syn 2.0.119",
@@ -4278,7 +4287,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "once_cell",
  "rustix",
  "windows-sys 0.61.2",
@@ -5274,7 +5283,7 @@ dependencies = [
  "chrono",
  "extend",
  "futures",
- "itertools 0.15.0",
+ "itertools 0.16.0",
  "json5",
  "musicbrainz-db-lite",
  "priority-queue",
