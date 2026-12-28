@@ -1,10 +1,10 @@
 use alistral_core::cli::colors::AlistralColors as _;
 use alistral_core::datastructures::entity_with_listens::collection::EntityWithListensCollection;
 use alistral_core::datastructures::listen_collection::traits::ListenCollectionReadable;
-use rust_decimal::Decimal;
 
 use crate::models::cli_components::comp_arrow::ComparisonArrow;
 use crate::models::cli_components::formaters::human_duration::HumanDurationFormat;
+use crate::models::cli_components::reports::utils::percentage::percentage;
 
 pub(super) fn comeback_duration<Ent, Lis>(
     current_discoveries: EntityWithListensCollection<Ent, Lis>,
@@ -22,17 +22,15 @@ where
     let current_track_count = current_recordings.total_duration();
     let previous_track_count = previous_recordings.total_duration();
 
-    let current_percent_discovered = (Decimal::new(current_discovered_count.num_seconds(), 0)
-        / Decimal::new(current_track_count.num_seconds(), 0))
-    .checked_mul(Decimal::ONE_HUNDRED)
-    .unwrap()
-    .trunc_with_scale(2);
+    let current_percent_discovered = percentage(
+        current_discovered_count.num_seconds(),
+        current_track_count.num_seconds(),
+    );
 
-    let previous_percent_discovered = (Decimal::new(previous_discovered_count.num_seconds(), 0)
-        / Decimal::new(previous_track_count.num_seconds(), 0))
-    .checked_mul(Decimal::ONE_HUNDRED)
-    .unwrap()
-    .trunc_with_scale(2);
+    let previous_percent_discovered = percentage(
+        previous_discovered_count.num_seconds(),
+        previous_track_count.num_seconds(),
+    );
 
     format!(
         "Corresponding to {} [{} {}] ({}% of the total listened time [{} {}%])",

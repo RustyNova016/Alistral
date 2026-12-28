@@ -1,9 +1,9 @@
 use alistral_core::cli::colors::AlistralColors as _;
 use alistral_core::datastructures::entity_with_listens::collection::EntityWithListensCollection;
 use musicbrainz_db_lite::models::musicbrainz::MusicbrainzEntity;
-use rust_decimal::Decimal;
 
 use crate::models::cli_components::comp_arrow::ComparisonArrow;
+use crate::models::cli_components::reports::utils::percentage::percentage;
 
 pub(super) fn discovery_counts<Ent, Lis>(
     current_discoveries: &EntityWithListensCollection<Ent, Lis>,
@@ -21,17 +21,13 @@ where
     let current_track_count = current_recordings.entity_count();
     let previous_track_count = previous_recordings.entity_count();
 
-    let current_percent_discovered = (Decimal::new(current_discovered_count as i64, 0)
-        / Decimal::new(current_track_count as i64, 0))
-    .checked_mul(Decimal::ONE_HUNDRED)
-    .unwrap()
-    .trunc_with_scale(2);
+    let current_percent_discovered =
+        percentage(current_discovered_count as i64, current_track_count as i64);
 
-    let previous_percent_discovered = (Decimal::new(previous_discovered_count as i64, 0)
-        / Decimal::new(previous_track_count as i64, 0))
-    .checked_mul(Decimal::ONE_HUNDRED)
-    .unwrap()
-    .trunc_with_scale(2);
+    let previous_percent_discovered = percentage(
+        previous_discovered_count as i64,
+        previous_track_count as i64,
+    );
 
     format!(
         "You listened to {} new {}s that debuted in this period [{} {}] ({}% of the total of {}s listened [{} {}%])",

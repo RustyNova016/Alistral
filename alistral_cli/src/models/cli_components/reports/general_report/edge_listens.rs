@@ -12,9 +12,10 @@ pub(super) async fn edge_listens(
     out: &mut String,
     current_recordings: &RecordingWithListensCollection,
 ) -> Result<(), GeneralReportError> {
-    let first_recording = current_recordings
-        .get_oldest_entity_listen()
-        .expect("The Report as at least one listen");
+    let Some(first_recording) = current_recordings.get_oldest_entity_listen() else {
+        // No listens in this period
+        return Ok(());
+    };
 
     writeln!(
         out,

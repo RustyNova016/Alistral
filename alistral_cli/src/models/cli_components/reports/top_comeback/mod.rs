@@ -147,3 +147,19 @@ where
 
     comeback
 }
+
+#[cfg(test)]
+mod tests {
+    use alistral_core::datastructures::entity_with_listens::recording::collection::RecordingWithListensCollection;
+
+    use super::*;
+
+    #[test]
+    fn summary_works_for_periods_without_listens() {
+        let empty = RecordingWithListensCollection::default;
+
+        comeback_counts(&empty(), &empty(), &empty(), &empty());
+        comeback_listens(&empty(), &empty(), &empty(), &empty());
+        comeback_duration(empty(), empty(), empty(), empty());
+    }
+}
