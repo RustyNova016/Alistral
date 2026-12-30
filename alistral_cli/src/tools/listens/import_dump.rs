@@ -110,7 +110,7 @@ impl ListenImportDumpCommand {
 //TODO: #449 Move ImportListen to models
 #[derive(Debug, Deserialize, Serialize)]
 struct ImportListen {
-    listened_at: i64,
+    listened_at: f64,
     track_metadata: ImportListenMetaData,
 }
 
@@ -203,7 +203,8 @@ impl ImportListen {
 
         let listen = Listen {
             id: 0,
-            listened_at: self.listened_at,
+            // LB now handles fractional timestamps... Need to properly handle that in Listionaire
+            listened_at: self.listened_at as i64,
             user: user_name.to_string(),
             recording_msid: self.track_metadata.recording_msid.clone(),
             data: Some(data),
