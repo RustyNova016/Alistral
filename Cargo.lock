@@ -68,7 +68,7 @@ dependencies = [
  "directories",
  "extend",
  "futures",
- "hotpath 0.33.3",
+ "hotpath 0.34.1",
  "indoc",
  "inquire",
  "interzic",
@@ -1311,7 +1311,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e35d6e78f4cebb90e51d543db8fe41528851d6deeef6ef21ebd4bfdc1e784776"
 dependencies = [
  "libc",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -1787,12 +1787,35 @@ dependencies = [
  "arc-swap",
  "cfg-if",
  "crossbeam-channel",
+ "futures-core",
+ "hdrhistogram",
+ "hotpath-drain 0.33.3",
+ "hotpath-macros 0.33.3",
+ "libc",
+ "pin-project-lite",
+ "quanta",
+ "regex-lite",
+ "serde",
+ "serde_json",
+ "time",
+ "tiny_http",
+ "ureq",
+]
+
+[[package]]
+name = "hotpath"
+version = "0.34.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c1ca5074fde2ea962bfaca13ce1f4d96485d295b6d2a3dfbfbed07f7755a1e93"
+dependencies = [
+ "cfg-if",
+ "crossbeam-channel",
  "futures-channel",
  "futures-core",
  "futures-sink",
  "hdrhistogram",
- "hotpath-drain",
- "hotpath-macros 0.33.3",
+ "hotpath-drain 0.34.1",
+ "hotpath-macros 0.34.1",
  "libc",
  "pin-project-lite",
  "quanta",
@@ -1803,7 +1826,6 @@ dependencies = [
  "tiny_http",
  "tracing",
  "tracing-subscriber",
- "ureq",
 ]
 
 [[package]]
@@ -1811,6 +1833,12 @@ name = "hotpath-drain"
 version = "0.33.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f94b164a67a6a2d28b03cb6c7d738f4bdb870987c27313aa3e48294b19f9db1c"
+
+[[package]]
+name = "hotpath-drain"
+version = "0.34.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "53d5f07d61a03955af5ec4b4a71bbafd8df6b666b673ea09755ef0fea508a3d1"
 
 [[package]]
 name = "hotpath-macros"
@@ -1832,6 +1860,17 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 2.0.119",
+]
+
+[[package]]
+name = "hotpath-macros"
+version = "0.34.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "73cb4cb10d5c2829543592ccaa4b010382dd6658a940b6c4a108e005650c43c0"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -3124,7 +3163,7 @@ dependencies = [
  "once_cell",
  "socket2",
  "tracing",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -3442,7 +3481,7 @@ dependencies = [
  "errno",
  "libc",
  "linux-raw-sys",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -3501,7 +3540,7 @@ dependencies = [
  "security-framework",
  "security-framework-sys",
  "webpki-root-certs",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -4327,10 +4366,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "once_cell",
  "rustix",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -4415,9 +4454,9 @@ dependencies = [
 
 [[package]]
 name = "tiny_http"
-version = "0.12.0"
+version = "0.12.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "389915df6413a2e74fb181895f933386023c71110878cd0825588928e64cdc82"
+checksum = "22826deb6e42ee87fd85d2a0a786edcfe5038beadc483f9ad4b5c51dba37e215"
 dependencies = [
  "ascii",
  "chunked_transfer",
@@ -5101,7 +5140,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
